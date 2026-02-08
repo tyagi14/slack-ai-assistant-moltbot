@@ -396,7 +396,3 @@ For production use, consider:
 | Scheduling | APScheduler | In-process, async-compatible |
 
 ---
-
-## License
-
-MIT — Use this as a learning resource, modify it, build on it.
